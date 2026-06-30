@@ -1,0 +1,1 @@
+Guide: [Setting up SDL3_mixer (OpenGL, WebAssembly)](https://ivan-enzhaev.github.io/tutorials/sdl3-opengl/wasm/setting-up-sdl3-mixer-opengl-wasm)
